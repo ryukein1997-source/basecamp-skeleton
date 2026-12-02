@@ -1,17 +1,1 @@
-# Cryptbase
-
-**All bones, no bloat.** A local-first, zero-dependency skeleton for small web
-apps — offline storage, hash routing, a CSS-variable theme engine, and UI
-primitives — proven by two complete apps built on the same foundation:
-
-- **Crypt Pantry** (`apps/pantry/`) — a polished fridge & pantry tracker with
-  expiry alerts and a low-stock shopping list.
-- **The Daily Crypt** (`apps/broadsheet/`) — a printable one-page broadsheet
-  generator.
-
-Built with **Kiro** (spec-driven development) for **Kiroween 2026**,
-Skeleton Crew category. The full spec, steering docs, hooks and custom agent
-configs live in [`.kiro/`](.kiro/) — start with
-[`.kiro/specs/cryptbase/requirements.md`](.kiro/specs/cryptbase/requirements.md).
-
-Status: spec phase — implementation in progress. See [BUILDLOG.md](BUILDLOG.md).
+IyBDcnlwdGJhc2UKCioqQWxsIGJvbmVzLCBubyBibG9hdC4qKiBBIGxvY2FsLWZpcnN0LCB6ZXJvLWRlcGVuZGVuY3kgc2tlbGV0b24gZm9yIHNtYWxsIHdlYgphcHBzIOKAlCBvZmZsaW5lIHN0b3JhZ2UsIGhhc2ggcm91dGluZywgYSBDU1MtdmFyaWFibGUgdGhlbWUgZW5naW5lLCBhbmQgVUkKcHJpbWl0aXZlcyDigJQgcHJvdmVuIGJ5IHR3byBjb21wbGV0ZSBhcHBzIGJ1aWx0IG9uIHRoZSBzYW1lIGZvdW5kYXRpb246CgotICoqQ3J5cHQgUGFudHJ5KiogKGBhcHBzL3BhbnRyeS9gKSDigJQgYSBwb2xpc2hlZCBmcmlkZ2UgJiBwYW50cnkgdHJhY2tlciB3aXRoCiAgZXhwaXJ5IGFsZXJ0cyBhbmQgYSBsb3ctc3RvY2sgc2hvcHBpbmcgbGlzdC4KLSAqKlRoZSBEYWlseSBDcnlwdCoqIChgYXBwcy9icm9hZHNoZWV0L2ApIOKAlCBhIHByaW50YWJsZSBvbmUtcGFnZSBicm9hZHNoZWV0CiAgZ2VuZXJhdG9yLgoKQnVpbHQgd2l0aCAqKktpcm8qKiAoc3BlYy1kcml2ZW4gZGV2ZWxvcG1lbnQpIGZvciAqKktpcm93ZWVuIDIwMjYqKiwKU2tlbGV0b24gQ3JldyBjYXRlZ29yeS4gVGhlIGZ1bGwgc3BlYywgc3RlZXJpbmcgZG9jcywgaG9va3MgYW5kIGN1c3RvbSBhZ2VudApjb25maWdzIGxpdmUgaW4gW2Aua2lyby9gXSgua2lyby8pIOKAlCBzdGFydCB3aXRoCltgLmtpcm8vc3BlY3MvY3J5cHRiYXNlL3JlcXVpcmVtZW50cy5tZGBdKC5raXJvL3NwZWNzL2NyeXB0YmFzZS9yZXF1aXJlbWVudHMubWQpLgoKU3RhdHVzOiBzdGFnZSAxIGNvbXBsZXRlIOKAlCBzcGVjICsgcHJvamVjdCBza2VsZXRvbiBpbiBwbGFjZTsgaW1wbGVtZW50YXRpb24Kb2YgdGhlIHNrZWxldG9uIGNvcmUgKHNwZWMgdGFza3MgMuKAkzcpIGlzIG5leHQuIFNlZSBbQlVJTERMT0cubWRdKEJVSUxETE9HLm1kKS4K
